@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://cdn.modrinth.com/data/cached_images/f755c249b8a5a66c75eb47818fb3de5fb8f036d1.png" alt="SixSeasons" width="600">
+
 # 🌦️ SixSeasons Wiki
 
 ### Bring the six traditional seasons of Bangladesh into Minecraft
@@ -13,6 +15,31 @@
 ---
 
 SixSeasons replaces the endless same-weather world with a living calendar. Each season changes the weather, farming, fishing, breeding, player survival and server events, so what you **wear, grow and build** matters all year round.
+
+<div align="center">
+<img src="https://cdn.modrinth.com/data/cached_images/c606b17ab43f4797bcec2d1d33d64a9e3bed8c62.png" alt="A year in six acts" width="800">
+</div>
+
+---
+
+## 🌍 Seasons at a Glance
+
+<table>
+  <tr>
+    <td align="center"><b>☀️ Summer</b><br><img src="https://cdn.modrinth.com/data/cached_images/4bcac9cae8e06682debb32d9cf82f1506d647645.png" alt="Summer" width="280"></td>
+    <td align="center"><b>🌧️ Monsoon</b><br><img src="https://cdn.modrinth.com/data/cached_images/8471cd5faf831aaa4ac035bf261c73b94de2f1cf.png" alt="Monsoon" width="280"></td>
+    <td align="center"><b>🌾 Autumn</b><br><img src="https://cdn.modrinth.com/data/cached_images/1a372ec17bc2257c4820f173534524ab96bfddb3.png" alt="Autumn" width="280"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🍂 Late Autumn</b><br><img src="https://cdn.modrinth.com/data/cached_images/2a99246a60bbc6da44d3761490f913caf61a9c77.png" alt="Late Autumn" width="280"></td>
+    <td align="center"><b>❄️ Winter</b><br><img src="https://cdn.modrinth.com/data/cached_images/787fb0edd70a1f284559cf7590d81b5704402b5d.png" alt="Winter" width="280"></td>
+    <td align="center"><b>🌸 Spring</b><br><img src="https://cdn.modrinth.com/data/cached_images/164396267c33b2a638e84e3f165179b818da426b.png" alt="Spring" width="280"></td>
+  </tr>
+</table>
+
+See [The Six Seasons](Seasons) for details on each one.
+
+---
 
 ## 📚 Wiki Contents
 
